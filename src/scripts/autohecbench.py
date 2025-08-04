@@ -24,7 +24,7 @@ class Benchmark:
             self.MAKE_ARGS = ['CUDA_ARCH=sm_{}'.format(args.nvidia_sm)]
         elif name.endswith('omp'):
             self.MAKE_ARGS = ['-f', 'Makefile.{}'.format('aomp')]
-            self.MAKE_ARGS.append('ARCH={}'.format('gfx906'))
+            self.MAKE_ARGS.append('ARCH={}'.format('gfx90a'))
             self.MAKE_ARGS.append('DEVICE={}'.format('gpu'))
         else:
             self.MAKE_ARGS = []
