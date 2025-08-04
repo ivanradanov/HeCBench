@@ -17,8 +17,6 @@ echo "dc is $dc" &>> "$RUN_INFO"
 CURDATE=$(date +"%Y-%m-%dT%H:%M:%S%z")
 HOST=$(hostname)
 
-mkdir -p "/l/ssd/ivanov2/"
-
 HECDIR="/home/$USER/src/benchmarks/HeCBench"
 
 cd "$HECDIR"
